@@ -1,4 +1,4 @@
-# CC-BOS Experiment Guide
+# SUT-SMBO Experiment Guide
 
 This project runs automatic jailbreak prompt generation and evaluation experiments (SUT-SMBO).
 
