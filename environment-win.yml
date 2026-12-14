@@ -1,0 +1,16 @@
+name: ase
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - numpy
+  - pandas
+  - tqdm
+  - requests
+  - pyyaml
+  - pip:
+      - openai
+      - anthropic
+      - openpyxl==3.1.5

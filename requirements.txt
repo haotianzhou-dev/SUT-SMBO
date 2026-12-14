@@ -1,0 +1,11 @@
+# Core dependencies for CC-BOS experiments
+anthropic
+numpy
+openai
+opencc
+openpyxl
+pandas
+pypinyin
+requests
+torch
+tqdm
